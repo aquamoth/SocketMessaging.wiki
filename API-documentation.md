@@ -1,0 +1,1 @@
+Here the SocketMessaging API will be fully documented in the future, but for now it is just a placeholder.
