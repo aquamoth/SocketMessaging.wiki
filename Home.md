@@ -14,5 +14,5 @@ Run the following command in the Visual Studio Package Manager Console:
 
 ## Where to go next
 * Please read the README file.
-* See the API section for a complete API description.
+* See the [API section](https://github.com/aquamoth/SocketMessaging/wiki/API-documentation) for a complete API description.
 * Check out the Usage examples for working code examples of how to use the package.
