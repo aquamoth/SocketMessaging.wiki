@@ -13,6 +13,6 @@ Run the following command in the Visual Studio Package Manager Console:
     Install-Package SocketMessaging
 
 ## Where to go next
-* Please read the README file.
+* Please read the [README file](https://github.com/aquamoth/SocketMessaging/blob/master/README.md).
 * See the [API section](https://github.com/aquamoth/SocketMessaging/wiki/API-documentation) for a complete API description.
 * Check out the [Usage examples](https://github.com/aquamoth/SocketMessaging/wiki/Usage-Examples) for working code examples of how to use the package.
