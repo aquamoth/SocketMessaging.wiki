@@ -2,7 +2,11 @@
 
 The TcpClient is used establish a connection with a tcp server. It is not confined to talking to [[TcpServer|API-1.1-TcpServer]]'s but can connect and exchange messages with any tcp server.
 
-After the connection is established `TcpClient`'s main responsibility is to driver the `Connection`s protected `Poll()` method that receives messages and identifies closed connections.
+After the connection is established `TcpClient`'s main responsibility is to driver the `Connection`'s protected `Poll()` method that receives messages and identifies closed connections.
+
+### Static Methods
+
+* [[Connect(IPAddress, int)|API-1.1-TcpClient-Connect]]
 
 ## Usage
 
