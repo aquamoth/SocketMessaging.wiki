@@ -2,9 +2,9 @@
 
 The `Connection` wraps a `Socket`. It is responsible for polling the receive buffer and trigger events as messages are received or a connection is closed.
 
-The `Connection` is base class to [[TcpClient|API-1.1-TcpClient]] and is contained in 
+The `Connection` is not meant to be instanced manually but is base class to [[TcpClient|API-1.1-TcpClient]] and is contained in the [[TcpServer|Api-1.1-TcpServer]]'s `Connections` enumeration.
 
-### Events
+### Public Events
 
 * ReceivedRaw
 * ReceivedMessage
