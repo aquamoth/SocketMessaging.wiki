@@ -6,7 +6,7 @@ After the connection is established `TcpClient`'s main responsibility is to driv
 
 ### Static Methods
 
-* [[Connect(IPAddress, int)|API-1.1-TcpClient-Connect]]
+* [[Connect(IPAddress, int)|API-1.1-TcpClient-Connect()]]
 
 ## Usage
 
