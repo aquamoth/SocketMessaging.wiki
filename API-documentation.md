@@ -8,9 +8,9 @@ The `TcpServer` opens sockets in listening mode while `TcpClient` connects the t
 * [[Connection|API-1.1-Connection]]
 * ConnectionEventArgs
 * MessageMode
-* TcpClient
+* [[TcpClient|API-1.1-TcpClient]]
 
 ## namespace SocketMessaging.Server
 
 * TcpListenerEx
-* TcpServer
+* [[TcpServer|API-1.1-TcpServer]]
