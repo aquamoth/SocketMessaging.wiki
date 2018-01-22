@@ -1,5 +1,3 @@
-#SocketMessaging wiki
-
 The SocketMessaging package simplifies the usage of `System.Net.Sockets` by solving two problems:
 
 1. It hides the need for polling constantly polling the connection to ensure it is still up and receive data.
