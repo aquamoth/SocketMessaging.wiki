@@ -1,5 +1,3 @@
-# Api documentation for SocketMessaging
-
 This documentent describes the API for version `1.1` where not otherwise stated.
 
 SocketMessaging exposes the two main classes `TcpClient` and `TcpServer`from which all connections are started.
